@@ -1,0 +1,78 @@
+.auth-page {
+  padding: 4rem 0;
+  min-height: 70vh;
+}
+
+.auth-card {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.auth-card h2 {
+  margin-bottom: 1rem;
+  color: #E91E63;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.08);
+}
+
+.error {
+  background: rgba(255,0,0,0.06);
+  color: #a00;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.notice {
+  background: rgba(233,30,99,0.08);
+  color: #E91E63;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  border: 1px solid rgba(233,30,99,0.12);
+}
+
+.auth-notice {
+  /* place the notice centered below the auth card (slightly centered after the form) */
+  position: static;
+  margin: 20px auto 0 auto;
+  z-index: 20;
+  max-width: 520px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  text-align: center;
+}
+
+.auth-switch {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.link-button {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0.35rem 0.7rem;
+  background: #E91E63;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.link-button:hover {
+  background: #C2185B;
+}

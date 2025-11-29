@@ -1,0 +1,7 @@
+.checkout-page{max-width:800px;margin:30px auto;padding:20px}
+.checkout-box{background:#fff;padding:16px;border-radius:8px;border:1px solid #eee}
+.checkout-item{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #f5f5f5}
+.checkout-total{font-weight:700;padding:12px 0;text-align:right}
+.payment-actions{text-align:right}
+.pay{background:#1f8a70;color:#fff;border:none;padding:10px 14px;border-radius:6px;cursor:pointer}
+.empty{padding:20px;background:#fff8e6;border-radius:6px;text-align:center}
