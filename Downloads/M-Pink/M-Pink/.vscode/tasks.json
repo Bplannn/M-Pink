@@ -5,9 +5,6 @@
 			"label": "Run Dev Server",
 			"type": "shell",
 			"command": "npm run dev",
-			"options": {
-				"cwd": "${workspaceFolder}/Downloads/M-Pink/M-Pink"
-			},
 			"isBackground": true,
 			"problemMatcher": []
 		}
